@@ -32,7 +32,7 @@ Each task contains:
 
 Clone the repository:
 
-git clone https://github.com/USERNAME/task-manager-api.git
+git clone https://github.com/anyankorsamuel7-cmd/task-manager-api-project.git
 
 Enter the project folder:
 
