@@ -81,7 +81,9 @@ Data is lost when the server restarts.
 ## 9. Contributors
 
 Anyankor Samuel
-
+Gabriel Williams
+Lil-ahrzi Drillman
+Fibre mediagroup
 
 ## 10. Project Status
 
